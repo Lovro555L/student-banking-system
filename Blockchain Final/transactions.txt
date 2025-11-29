@@ -1,0 +1,20 @@
+2
+29/11/2025 17:04:10
+Money Sent to Lovro Ivaniševiæ
+-5
+50495
+1
+29/11/2025 17:04:10
+Money Received from Yahya Ramzi
++5
+9505
+1
+29/11/2025 17:05:34
+Money Sent to Yahya Ramzi
+-5
+9500
+2
+29/11/2025 17:05:34
+Money Received from Lovro Ivaniševiæ
++5
+50500
